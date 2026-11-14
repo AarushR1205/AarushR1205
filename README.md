@@ -53,10 +53,10 @@ I'm a B.Tech Computer Science & Engineering graduate focused on building practic
 
 ---
 
-### 📊 Mental Health Score Predictor
-- Developed and deployed a full-stack ML application integrating a Scikit-learn regression model with a FastAPI REST API for real-time predictions.
-- Implemented an automated Pandas preprocessing pipeline and JavaScript frontend to streamline data processing and prediction delivery. 
-- 👉 [View Project](https://github.com/AarushR1205/mental-health-score-predictor.git)
+### 🏠 NYC House Type Predictor
+- Developed and deployed a full-stack machine learning application using a Scikit-learn classification pipeline and FastAPI REST API to predict Airbnb room types in New York City.
+- Integrated Pandas-based data preprocessing and a responsive HTML, CSS, and JavaScript frontend to deliver real-time predictions with class-wise probability scores.
+- 👉 [View Project](https://github.com/AarushR1205/NYC_HouseType_Predictor.git)
 
 ---
 
