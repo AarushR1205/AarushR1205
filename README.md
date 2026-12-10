@@ -26,17 +26,27 @@ I'm a B.Tech Computer Science & Engineering graduate focused on building practic
 
 **AI/ML:**  
 `Artificial Intelligence` `Machine Learning` `Data Analysis & Visualization ` 
-`Deep Learning` `Generative AI` `Agentic AI`  
+`Deep Learning` `Generative AI` `Agentic AI` `Prompt Engineering`
 
 **Development:**
-`HTML` `CSS` `JavaScript` `REST API` `React.js` `Node.js` `Express.js` `MongoDB` 
+`HTML` `CSS` `JavaScript` `REST API` `React.js` `Node.js` `Express.js` `MongoDB`  `PostgreSQL`
 
 **Tools & Platforms:**  
-`Git` `GitHub` `Jupyter Notebook` `VS Code` `Google Colab` `Antigravity` `Deployment` `LLMs` 
+`Git` `GitHub` `Jupyter Notebook` `VS Code` `Google Colab` `Antigravity` `Render` `LLMs` 
 
 ---
 
-## 🔥 Top Projects
+## 🔥 Projects
+
+### 🎯 AI-Career-Prep
+
+- Developed a MERN Stack LLM-powered interview prep pipeline using Groq (openai/gpt-oss-120b) and strict Zod JSON Schema 
+validation to enforce deterministic, type-safe outputs from unstructured job descriptions and resumes.
+- Built an end-to-end context ingestion and persistence backend in Node.js, Express, and MongoDB featuring in-memory 
+PDF parsing (pdf-parse) for prompt grounding alongside cookie-authenticated, user-scoped report storage.
+- 👉 [View Project](https://github.com/AarushR1205/ai-career-prep.git)
+
+---
 
 ### ✈️ TripMate AI – AI Travel Planner
 
