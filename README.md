@@ -119,5 +119,5 @@ Jun 2025 – Sep 2025
 ## 📫 Connect With Me
 
 - 💼 LinkedIn: https://www.linkedin.com/in/aarush-rawat-24b698350/ 
-- 📧 Email: rawataatush2005@gmail.com
+- 📧 Email: rawataarush2005@gmail.com
 - 📸 Instagram : https://www.instagram.com/aarushr05/
